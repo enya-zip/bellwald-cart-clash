@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="de"><head><script src="hf-runtime.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#132720"><meta name="apple-mobile-web-app-capable" content="yes"><title>Bellwald Cart Clash</title><meta name="description" content="Deine Mountaincart-Abfahrt durch Bellwald: präzise lenken, Münzen sammeln und die schnellste Linie finden."><meta property="og:title" content="Bellwald Cart Clash"><meta property="og:description" content="Ein Berg. Deine Linie. Mountaincart-Rennen mit Online-Bestenliste."><meta property="og:image" content="https://bellwald-cart-clash.higgsfield.app/assets/cover.jpg"><meta property="og:url" content="https://bellwald-cart-clash.higgsfield.app"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="./assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="./assets/icon-192.png"><link rel="manifest" href="./site.webmanifest"><link rel="preload" href="./assets/portrait.webp" as="image"><link rel="stylesheet" href="./style.css?v=3"></head>
+<body><main id="shell" aria-label="Bellwald Cart Clash">
+<canvas id="race" aria-label="Mountaincart-Rennstrecke"></canvas>
+<div class="backdrop"></div>
+<section id="cover" class="screen active">
+ <div class="brand">BELLWALD<span class="brand-sub">ENDLICH NUR WIR.</span></div>
+ <div class="cover-title"><span class="eyebrow">EIN BERG. DEINE LINIE.</span><h1>CART<br><em>CLASH</em></h1><p>DEIN BERG. DEIN ABENTEUER.</p></div>
+ <div class="cover-bottom"><button class="primary" id="enter">TIPPEN ZUM START </button><p class="small">Ein Daumen. Die ganze Bergwelt.</p></div>
+</section>
+<section id="menu" class="screen">
+ <header><div class="brand compact">BELLWALD<span class="brand-sub">CART CLASH</span></div><button data-open="settings" class="iconbtn" aria-label="Einstellungen">OPTIONEN</button></header>
+ <div class="menu-title"><span class="eyebrow">BEREIT FÜR DIE TALFAHRT?</span><h2>DEIN CART.<br>DEINE LINIE.</h2></div>
+ <div class="menu-bottom"><div class="route-card"><div><span class="eyebrow">DIE TALFAHRT</span><strong>Richinen bis Bellwald</strong><small>3 Abschnitte · 90 Sekunden · 3 Leben</small></div></div>
+ <div class="personal"><span>DEIN REKORD <b id="menu-best">–</b></span><span>GESAMMELT <b id="menu-coins">0 Münzen</b></span></div>
+ <button id="play" class="primary big">ABFAHRT STARTEN</button>
+ <button data-open="training" class="outline training-link">So geht’s</button>
+ <nav><button data-open="garage"><span>Garage</span></button><button data-open="records"><span>Bestenliste</span></button><a href="https://www.bellwald.ch/sommer/outdoor-abenteuer/mountain-cart" target="_blank" rel="noopener noreferrer"><span>In echt erleben</span></a></nav>
+ <small class="prototype">Spielkonzept für Bellwald Tourismus</small></div>
+</section>
+<section id="hud" class="screen">
+ <div class="hud-top"><div class="hud-stat"><small>ZEIT</small><strong id="time">1:30</strong></div><div class="hud-stat center"><small>PUNKTE</small><strong id="score">00000</strong></div><button id="pause" class="iconbtn" aria-label="Pause">PAUSE</button></div>
+ <div class="race-sub"><span id="lives" aria-label="3 Leben">3 / 3 LEBEN</span><span id="coins">0 Münzen</span></div>
+ <div class="progress"><div id="progress-fill"></div><i style="left:30%"></i><i style="left:64%"></i></div><div class="stage-labels"><span id="stage">01 / BERGWIESEN</span><span id="meters">3’000 m</span></div>
+ <button id="skip-training" hidden>Training überspringen</button><div id="announcement" aria-live="polite"></div><div id="countdown"></div>
+ <div class="hud-bottom"><div class="speed"><strong id="speed">0</strong><small>KM/H</small></div><div id="hint"><span>ZIEHEN ZUM LENKEN</span></div><button id="turbo" aria-label="Turbo"><b>TURBO</b><span class="energy-track"><span id="energy"></span></span></button></div>
+</section>
+<section id="sheet" class="screen"><div class="sheet-panel"><div class="sheet-head"><button id="back" class="iconbtn" aria-label="Zurück">ZURÜCK</button><span id="sheet-label" class="eyebrow"></span><span></span></div><div id="sheet-body"></div></div></section>
+<div id="toast" role="status"></div><div id="debug"></div>
+</main><script type="module" src="./client.js?v=4"></script></body></html>
