@@ -1,0 +1,38 @@
+{
+  "testedAt": "2026-11-13T12:24:42.658Z",
+  "errors": [],
+  "missing": [],
+  "first": {
+    "phase": "won",
+    "score": 11366,
+    "ticks": 3540,
+    "coins": 34
+  },
+  "second": {
+    "phase": "lost",
+    "score": 741,
+    "ticks": 758,
+    "coins": 0
+  },
+  "trainingTouch": true,
+  "pause": true,
+  "retrySaving": true,
+  "crossSessionBoard": true,
+  "settings": {
+    "sound": false,
+    "music": false,
+    "motion": false,
+    "large": false,
+    "ghost": true
+  },
+  "bounds": {
+    "w": 320,
+    "sw": 320,
+    "h": 568,
+    "sh": 568
+  },
+  "normalBoard": {
+    "season": "Cart Clash · 2026",
+    "records": []
+  }
+}

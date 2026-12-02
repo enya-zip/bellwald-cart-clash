@@ -1,0 +1,18 @@
+id,role,type,description,size/ratio,style line ref,source
+portrait,cover and main menu,image,cart drifting alpine path,9:16,STYLE1,generate
+launch,launch and social cover,image,cart drifting alpine path,3:2,STYLE1,generate
+panorama,race background,image,Bellwald alpine valley panorama,16:9,STYLE1,generate
+cart,player and garage,image,rear helmeted mountaincart driver,1:1,STYLE1,generate
+tree,roadside scenery,image,alpine larch tree,1:1,STYLE1,generate
+chalet,village scenery,image,traditional Valais wooden chalet,1:1,STYLE1,generate
+rock,race hazard,image,granite rock cluster,1:1,STYLE1,generate
+music,racing soundtrack,audio,original synthesized alpine instrumental,16 bars,none,generate
+drift,drift audio,audio,synthesized feedback,short,none,generate
+boost,turbo audio,audio,synthesized acceleration arpeggio,short,none,generate
+cart-blue,unlocked paint,image,blue frame variation,400px,STYLE1,generate
+cart-gold,unlocked paint,image,gold frame variation,400px,STYLE1,generate
+gravel,road texture,image,procedural gravel,128px,STYLE1,generate
+grass,terrain texture,image,procedural grass,128px,STYLE1,generate
+cart-rear,player sprite corrected chase view,image,symmetrical rear mountaincart rider,1:1,STYLE1 corrected rear camera,built-in image generation
+minigame-scenes,15 interactive game boards,canvas,brass rope timber water flowers and outdoor equipment drawn as functional game objects,360x420,existing alpine palette,authored canvas
+minigame-background,collection and game scenery,image,reuse existing alpine panorama and chalet art,existing sizes,STYLE1,existing project assets
